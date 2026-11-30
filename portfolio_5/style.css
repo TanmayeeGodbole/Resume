@@ -108,3 +108,10 @@ footer{background:transparent}
 .cert h3{font-size:1.25rem;line-height:1.25;margin:.3rem 0 .6rem}
 .cert p:not(.meta):not(.clinks){font-size:1rem;line-height:1.6;color:var(--muted)}
 .cert .clinks{margin-top:1rem}
+
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.2rem}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.6rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.2rem;position:relative}
+.quote::before{content:"\201C";position:absolute;top:.3rem;right:1.1rem;font:800 4.5rem/1 "Bricolage Grotesque",sans-serif;color:var(--gold);opacity:.7}
+.quote blockquote{font-size:1rem;line-height:1.65;color:var(--fg);padding-top:.6rem}
+.quote figcaption{margin:0;border-top:1px solid var(--line);padding-top:.9rem;display:flex;flex-direction:column;font-size:1rem}
+.quote figcaption strong{color:var(--fg)}.quote figcaption span{color:var(--accent);font-size:.95rem}
